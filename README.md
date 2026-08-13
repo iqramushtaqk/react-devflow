@@ -4,21 +4,13 @@
 
 A modern React application for managing tasks, focus sessions, code snippets, and AI-driven productivity insights — built in a single unified workspace.
 
-<br />
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-22d3ee?style=for-the-badge)](https://devflow-react-ai.netlify.app/)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![License](https://img.shields.io/badge/License-MIT-emerald?style=flat-square)](LICENSE)
-
 ---
 
 ## Live Demo
 
 **Open the app instantly in your browser — no download or installation required.**
 
-### 👉 [https://devflow-react-ai.netlify.app/](https://devflow-react-ai.netlify.app/)
+https://devflow-react-ai.netlify.app/
 
 Add your own tasks, start a focus timer, save code snippets, and chat with the AI assistant. Everything saves automatically in your browser.
 
@@ -77,17 +69,17 @@ DevFlow includes an integrated AI productivity coach that works with your live d
 
 ```
 src/
-├── App.jsx                  # Root layout & view routing
-├── context/AppContext.jsx   # Global state management
-├── hooks/useLocalStorage.js # Browser storage hook
-├── utils/aiEngine.js        # AI insight & response logic
+├── App.jsx
+├── context/AppContext.jsx
+├── hooks/useLocalStorage.js
+├── utils/aiEngine.js
 └── components/
-    ├── Sidebar.jsx          # Navigation
-    ├── Dashboard.jsx        # Home view
-    ├── TaskBoard.jsx        # Kanban board
-    ├── PomodoroTimer.jsx    # Focus timer
-    ├── SnippetVault.jsx     # Code snippets
-    └── AIAssistant.jsx      # AI chat panel
+    ├── Sidebar.jsx
+    ├── Dashboard.jsx
+    ├── TaskBoard.jsx
+    ├── PomodoroTimer.jsx
+    ├── SnippetVault.jsx
+    └── AIAssistant.jsx
 ```
 
 ---
@@ -96,17 +88,15 @@ src/
 
 | Document | Description |
 |----------|-------------|
-| [PROMPTS.md](./PROMPTS.md) | Prompts used during AI-assisted development |
-| [REFLECTION.md](./REFLECTION.md) | How AI assisted the build and manual improvements made |
+| PROMPTS.md | Prompts used during AI-assisted development |
+| REFLECTION.md | How AI assisted the build and manual improvements made |
 
 ---
 
 ## License
 
-This project is licensed under the [MIT License](./LICENSE).
+MIT License
 
 ---
-
-**[Try DevFlow Live](https://devflow-react-ai.netlify.app/)**
 
 Built with React, Vite, and Tailwind CSS.
