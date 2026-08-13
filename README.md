@@ -6,6 +6,7 @@ A modern React application for managing tasks, focus sessions, code snippets, an
 
 <br />
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-22d3ee?style=for-the-badge)](https://devflow-react-ai.netlify.app/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
@@ -13,33 +14,25 @@ A modern React application for managing tasks, focus sessions, code snippets, an
 
 ---
 
+## Live Demo
+
+**Open the app instantly in your browser — no download or installation required.**
+
+### 👉 [https://devflow-react-ai.netlify.app/](https://devflow-react-ai.netlify.app/)
+
+Add your own tasks, start a focus timer, save code snippets, and chat with the AI assistant. Everything saves automatically in your browser.
+
+---
+
 ## Overview
 
 DevFlow helps developers stay organized without switching between multiple tools. Manage a Kanban task board, run Pomodoro focus sessions, store reusable code snippets, and receive contextual AI advice — all from one polished interface.
 
+- **Instant access** — use the live demo link above from any device
 - **Personal workspace** — add, edit, and organize your own tasks
 - **No account needed** — data persists locally in your browser
 - **AI-powered** — smart insights based on your real activity
 - **Fully responsive** — works on desktop and mobile
-
----
-
-## Getting Started
-
-DevFlow runs locally on your machine. It is **not a hosted website** — the app is visible only while the development server is running.
-
-```bash
-npm install
-npm run dev
-```
-
-Once started, open:
-
-```
-http://localhost:5173
-```
-
-> **Note:** This address is local to your computer. Other people can only use the app if they have the project files and run the same commands on their own machine.
 
 ---
 
@@ -113,5 +106,7 @@ src/
 This project is licensed under the [MIT License](./LICENSE).
 
 ---
+
+**[Try DevFlow Live](https://devflow-react-ai.netlify.app/)**
 
 Built with React, Vite, and Tailwind CSS.
